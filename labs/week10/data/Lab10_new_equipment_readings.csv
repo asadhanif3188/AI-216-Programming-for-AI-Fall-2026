@@ -1,0 +1,7 @@
+record_id,site,machine_type,temperature_c,vibration_mm_s,runtime_hours,days_since_service
+NEW-001,north,pump,37.2,1.6,1600,30.0
+NEW-002,workshop,fan,59.1,5.4,9700,380.0
+NEW-003,remote,compressor,47.0,3.5,4200,125.0
+NEW-004,south,chiller,53.7,4.2,6500,270.0
+NEW-005,north,pump,,2.1,3100,
+NEW-006,workshop,,34.8,,2400,55.0
