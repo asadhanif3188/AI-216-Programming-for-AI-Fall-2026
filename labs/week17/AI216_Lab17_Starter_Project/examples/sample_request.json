@@ -1,0 +1,8 @@
+{
+  "site": "north",
+  "machine_type": "pump",
+  "temperature_c": 65.0,
+  "vibration_mm_s": 2.5,
+  "runtime_hours": 900.0,
+  "days_since_service": 35
+}

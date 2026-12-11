@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.git/
+.env
+*.py[cod]
+artifacts/*
+!artifacts/.gitkeep
+reports/*
+!reports/.gitkeep
+data/
+tests/
+docs/
