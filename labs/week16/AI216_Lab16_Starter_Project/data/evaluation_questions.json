@@ -1,0 +1,54 @@
+[
+  {
+    "case_id": "Q01",
+    "question": "Which Wi-Fi network should students select?",
+    "relevant_chunk_ids": [
+      "wifi-guide-0000"
+    ],
+    "answerable": true
+  },
+  {
+    "case_id": "Q02",
+    "question": "What should a student do if the password reset request fails?",
+    "relevant_chunk_ids": [
+      "account-guide-0000"
+    ],
+    "answerable": true
+  },
+  {
+    "case_id": "Q03",
+    "question": "What information should be included in a software request?",
+    "relevant_chunk_ids": [
+      "software-guide-0000"
+    ],
+    "answerable": true
+  },
+  {
+    "case_id": "Q04",
+    "question": "When is the fictional IT desk available?",
+    "relevant_chunk_ids": [
+      "support-guide-0000"
+    ],
+    "answerable": true
+  },
+  {
+    "case_id": "Q05",
+    "question": "Can a student assume that every software request will be approved?",
+    "relevant_chunk_ids": [
+      "software-guide-0000"
+    ],
+    "answerable": true
+  },
+  {
+    "case_id": "Q06",
+    "question": "What is the fee for replacing a laptop?",
+    "relevant_chunk_ids": [],
+    "answerable": false
+  },
+  {
+    "case_id": "Q07",
+    "question": "Which building contains the IT desk?",
+    "relevant_chunk_ids": [],
+    "answerable": false
+  }
+]

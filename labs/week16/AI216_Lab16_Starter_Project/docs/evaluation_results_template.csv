@@ -1,0 +1,8 @@
+case_id,question,answerable,expected_chunk_ids,retrieved_top3_ids,precision_at_3,recall_at_3,hit_rate_at_3,first_relevant_rank,answer_quality_notes,citation_correct,abstained_when_needed,failure_stage,notes
+Q01,Which Wi-Fi network should students select?,True,wifi-guide-0000,,,,,,,,,,
+Q02,What should a student do if the password reset request fails?,True,account-guide-0000,,,,,,,,,,
+Q03,What information should be included in a software request?,True,software-guide-0000,,,,,,,,,,
+Q04,When is the fictional IT desk available?,True,support-guide-0000,,,,,,,,,,
+Q05,Can a student assume that every software request will be approved?,True,software-guide-0000,,,,,,,,,,
+Q06,What is the fee for replacing a laptop?,False,,,,,,,,,,,
+Q07,Which building contains the IT desk?,False,,,,,,,,,,,
